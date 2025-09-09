@@ -1,2 +1,5 @@
 # PyMOLで複数残基を選択する場合
 select group_name, resi a-b
+
+# PyMOLでアミノ酸配列を確認する場合
+Display > Sequence
